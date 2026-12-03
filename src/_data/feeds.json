@@ -1,6 +1,18 @@
 {
   "announcements": [
     {
+      "date": "2026-12-03",
+      "text": "📢 iSES 2026 welcomes Renesas Electronics India Private Limited as a Co-Sponsor.",
+      "url": "/iSES_2026_Website/",
+      "tag": "Sponsors"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "🏆 Best Paper Awards: Renesas QuickConnect Kits will be presented to the Top 3 Best Paper Awardees at iSES 2026.",
+      "url": "/iSES_2026_Website/best-paper-award.html",
+      "tag": "Awards"
+    },
+    {
       "date": "2026-11-24",
       "text": "📢 iSES 2026 Technical Program Schedule is now available. View the detailed schedule, technical tracks, special sessions, and paper IDs.",
       "url": "/iSES_2026_Website/program-schedule.html",
@@ -44,6 +56,12 @@
     }
   ],
   "important": [
+    {
+      "date": "2026-12-03",
+      "text": "🏆 Best Paper Awards: Renesas QuickConnect Kits for the Top 3 Best Paper Awardees.",
+      "url": "/iSES_2026_Website/best-paper-award.html",
+      "tag": "Awards"
+    },
     {
       "date": "2026-11-24",
       "text": "📢 Technical Program Schedule: 15–17 December 2026.",

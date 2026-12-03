@@ -17,19 +17,25 @@
     }
   ],
   "co_sponsor": [
-    {
-      "name": "Ministry of Electronics and Information Technology (MeitY)",
-      "href": "https://www.meity.gov.in/",
-      "logo": "/images/sponsors/MEITY.jpg",
-      "placeholder": "MeitY"
-    },
-    {
-  "name": "Council of Scientific and Industrial Research (CSIR)",
-  "href": "https://www.csir.res.in/",
-  "logo": "/images/sponsors/CSIR.jpg",
-  "placeholder": "CSIR"
-}
-  ],
+  {
+    "name": "Ministry of Electronics and Information Technology (MeitY)",
+    "href": "https://www.meity.gov.in/",
+    "logo": "/images/sponsors/MEITY.jpg",
+    "placeholder": "MeitY"
+  },
+  {
+    "name": "Council of Scientific and Industrial Research (CSIR)",
+    "href": "https://www.csir.res.in/",
+    "logo": "/images/sponsors/CSIR.jpg",
+    "placeholder": "CSIR"
+  },
+  {
+    "name": "Renesas Electronics India Private Limited",
+    "href": "https://www.renesas.com/",
+    "logo": "/images/sponsors/Renesas.png",
+    "placeholder": "Renesas"
+  }
+],
   "sponsorship_contact": {
     "email": "ises2026@nitgoa.ac.in",
     "coordinators": [
