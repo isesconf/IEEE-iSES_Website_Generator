@@ -592,5 +592,23 @@
   "affiliation": "Ministry of Electronics & Information Technology (MeitY), Government of India",
   "photo": "/images/SteeringCommittee/NishitGupta.jpg",
   "url": "https://www.linkedin.com/in/guptanishit/"
+}, 
+"devesh-dwivedi": {
+  "name": "Dr. Devesh Dwivedi",
+  "affiliation": "Director, eNVM Product Development & India Site Head, Design Engineering CoE, GlobalFoundries",
+  "photo": "/images/KeynoteSpeakers/DeveshDwivedi.png",
+  "url": "https://www.linkedin.com/in/deveshdwivedi"
+},
+"preet-yadav": {
+  "name": "Preet Yadav",
+  "affiliation": "Head India Innovation Ecosystem, NXP Semiconductors",
+  "photo": "/images/KeynoteSpeakers/PreetYadav.png",
+  "url": "https://in.linkedin.com/in/preet-yadav"
+}, 
+"suman-dwivedi": {
+  "name": "Suman Dwivedi",
+  "affiliation": "Director of Engineering, LeadSoc Technologies",
+  "photo": "/images/KeynoteSpeakers/SumanDwivedi.png",
+  "url": "https://www.linkedin.com/in/suman-dwivedi-99a83a9/"
 }
 }
