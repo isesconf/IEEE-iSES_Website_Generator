@@ -28,6 +28,12 @@
     "href": "https://www.csir.res.in/",
     "logo": "/images/sponsors/CSIR.jpg",
     "placeholder": "CSIR"
+  },
+  {
+    "name": "Renesas Electronics India Private Limited",
+    "href": "https://www.renesas.com/",
+    "logo": "/images/sponsors/Renesas.png",
+    "placeholder": "Renesas"
   }
 ],
   "sponsorship_contact": {
