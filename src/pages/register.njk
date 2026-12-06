@@ -12,6 +12,13 @@ bodyClass: "homepage is-preload"
 <div class="title inline-9456def6cd">Registration</div>
 <div class="container">
 
+<div role="status" style="background: #fff3cd; border: 1px solid #ffda6a; border-radius: 6px; padding: 15px; margin-bottom: 20px; text-align: center; color: #664d03;">
+  <strong>Registration payments are now closed.</strong>
+  <br/>
+  For any registration-related inquiries, please contact the Registration Chairs.
+</div>
+
+
 <!-- What's included -->
 <p class="inline-deaf6481e1">
   Symposium Registration includes pre-symposium tutorials, access to all sessions, coffee breaks, lunches, and banquet dinner. (Proceedings provided online)
@@ -50,7 +57,8 @@ bodyClass: "homepage is-preload"
   <li>The payment can be made using Indian National Rupee (INR) or US dollar rate as mentioned for the different categories.</li>
   <li>The early registration deadline is <strong>{{ registration.deadlines.authorRegistrationDisplay }}</strong>. This is also the deadline for all the authors to register.</li>
   <li>Registration of at most <strong>ONE</strong> more additional paper(s) by the same author is available at the IEEE and symposium processing charges.</li>
-  <li>
+  {#
+<li>
   <p class="inline-93b7c4b42e">
   Fill up the Registration Form -
   <a href="https://forms.gle/2X3peZLWazerKiHp6" target="_blank" rel="noopener noreferrer">
@@ -58,6 +66,8 @@ bodyClass: "homepage is-preload"
   </a>
   </p>
 </li>
+#}
+<li><strong style="color: #777;">Registration Form — Closed</strong></li>
   <li>For More Details, Contact
     <strong>{{ registration.contacts[0].name }}</strong>
     {% if registration.contacts[1] %} or <strong>{{ registration.contacts[1].name }}</strong>{% endif %}.
@@ -131,7 +141,7 @@ bodyClass: "homepage is-preload"
 <div class="notice-box inline-dd04992587">
 
 <h2 class="inline-8ae97b1536">
-  Payment Portal &amp; Bank Details
+  Payment Portal — Closed
 </h2>
 
 <br/>
@@ -162,9 +172,7 @@ bodyClass: "homepage is-preload"
         <td>{{ item.label }}</td>
         <td>{{ item.amount }}</td>
         <td>
-          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
-            Pay Now
-          </a>
+          <span style="color: #777; font-weight: 600;">Payment Closed</span>
         </td>
       </tr>
       {% endfor %}
@@ -201,9 +209,7 @@ bodyClass: "homepage is-preload"
         <td>{{ item.label }}</td>
         <td>{{ item.usdAmount }}</td>
         <td>
-          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
-            Pay Now
-          </a>
+          <span style="color: #777; font-weight: 600;">Payment Closed</span>
         </td>
       </tr>
       {% endfor %}
@@ -214,6 +220,7 @@ bodyClass: "homepage is-preload"
 
 <br/>
 
+{#
 <div class="payment-box">
   <p class="inline-69fcc6852c">
     Bank Account details for the payment
@@ -236,6 +243,7 @@ bodyClass: "homepage is-preload"
     <dd>{{ registration.payment.bank.bankAddress }}</dd>
   </dl>
 </div>
+#}
 
 <br/>
 
