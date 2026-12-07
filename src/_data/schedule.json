@@ -1,4 +1,3 @@
-
 {
   "tutorials": [
     {
@@ -79,7 +78,6 @@
       ]
     }
   ],
-
   "tracks": {
     "ERS": "Energy-Efficient, Reliable VLSI Systems",
     "AIR": "AI, Robotics and Automation",
@@ -88,7 +86,6 @@
     "SIP": "Secure Information Processing",
     "VIS": "Vehicular Intelligent Systems"
   },
-
   "rooms": [
     {
       "name": "Room 1",
@@ -111,7 +108,6 @@
       "venue": "Gyan Mandir"
     }
   ],
-
   "conference": [
     {
       "day": "Day 1",
@@ -144,27 +140,60 @@
             {
               "type": "TT",
               "track": "ERS",
-              "papers": [174, 275, 304, 333, 58, 124]
+              "papers": [
+                174,
+                275,
+                31,
+                304,
+                333,
+                58
+              ]
             },
             {
               "type": "TT",
               "track": "AIR",
-              "papers": [293, 155, 204, 319, 303]
+              "papers": [
+                260,
+                155,
+                204,
+                319,
+                303,
+                293
+              ]
             },
             {
               "type": "TT",
               "track": "NVS",
-              "papers": [300, 225, 317, 393]
+              "papers": [
+                300,
+                225,
+                317,
+                393,
+                366,
+                262
+              ]
             },
             {
               "type": "TT",
               "track": "IoT",
-              "papers": [237, 161, 232, 242, 52, 471]
+              "papers": [
+                237,
+                161,
+                232,
+                242,
+                52
+              ]
             },
             {
               "type": "SS",
               "title": "Energy-Efficient Edge AI and Intelligent Hardware for Sustainable Energy Systems",
-              "papers": [476, 490, 492, 495, 501]
+              "papers": [
+                476,
+                492,
+                495,
+                501,
+                490
+              ]
             }
           ]
         },
@@ -182,27 +211,61 @@
             {
               "type": "TT",
               "track": "ERS",
-              "papers": [44, 384, 297, 18, 31, 213]
+              "papers": [
+                44,
+                384,
+                297,
+                18,
+                124,
+                213
+              ]
             },
             {
               "type": "TT",
               "track": "AIR",
-              "papers": [260, 301, 315, 330, 376]
+              "papers": [
+                301,
+                315,
+                330,
+                376
+              ]
             },
             {
               "type": "TT",
               "track": "SIP",
-              "papers": [50, 48, 372, 391, 310]
+              "papers": [
+                50,
+                48,
+                372,
+                391,
+                310
+              ]
             },
             {
               "type": "TT",
               "track": "IoT",
-              "papers": [66, 277, 292, 302, 362, 499]
+              "papers": [
+                66,
+                277,
+                292,
+                302,
+                362,
+                499
+              ]
             },
             {
               "type": "SS",
               "title": "Advanced Intelligent Technologies for Next-Generation Smart Healthcare Systems",
-              "papers": [321, 470, 443, 487, 486, 478, 484]
+              "papers": [
+                321,
+                470,
+                443,
+                487,
+                486,
+                478,
+                484,
+                446
+              ]
             }
           ]
         }
@@ -221,27 +284,62 @@
             {
               "type": "TT",
               "track": "SIP",
-              "papers": [5, 358, 113, 236, 251, 360]
+              "papers": [
+                5,
+                358,
+                113,
+                236,
+                251,
+                360
+              ]
             },
             {
               "type": "TT",
               "track": "AIR",
-              "papers": [271, 345, 328, 288, 176, 308]
+              "papers": [
+                271,
+                345,
+                328,
+                288,
+                176,
+                308
+              ]
             },
             {
               "type": "TT",
               "track": "ERS",
-              "papers": [12, 371, 377, 186, 367, 296]
+              "papers": [
+                12,
+                371,
+                377,
+                186,
+                367,
+                296
+              ]
             },
             {
               "type": "TT",
               "track": "ERS",
-              "papers": [49, 289, 298, 299, 338, 195]
+              "papers": [
+                49,
+                289,
+                298,
+                299,
+                338,
+                195
+              ]
             },
             {
               "type": "SS",
               "title": "Hardware-Assisted Security for Smart Electronics & Blockchain-Enabled Secure, Trustworthy, and Decentralized Smart Systems",
-              "papers": [496, 498, 494, 479, 466, 493, 425]
+              "papers": [
+                496,
+                494,
+                479,
+                466,
+                493,
+                425
+              ]
             }
           ]
         },
@@ -259,27 +357,63 @@
             {
               "type": "TT",
               "track": "NVS",
-              "papers": [65, 284, 285, 390, 68, 366]
+              "papers": [
+                65,
+                284,
+                285,
+                390,
+                68,
+                151
+              ]
             },
             {
               "type": "TT",
               "track": "AIR",
-              "papers": [129, 353, 389, 39, 148, 15]
+              "papers": [
+                129,
+                353,
+                389,
+                39,
+                148,
+                15
+              ]
             },
             {
               "type": "TT",
               "track": "ERS",
-              "papers": [386, 256, 307, 37, 243, 363]
+              "papers": [
+                386,
+                256,
+                307,
+                37,
+                243,
+                363
+              ]
             },
             {
               "type": "TT",
               "track": "IoT",
-              "papers": [248, 146, 177, 250, 14, 21]
+              "papers": [
+                248,
+                146,
+                250,
+                14,
+                21,
+                351
+              ]
             },
             {
               "type": "SS",
               "title": "Affordable Healthcare Technologies – From Sensing to Edge Intelligence",
-              "papers": [451, 458, 453, 454, 480, 455, 475]
+              "papers": [
+                451,
+                458,
+                453,
+                454,
+                480,
+                455,
+                475
+              ]
             }
           ]
         },
@@ -297,27 +431,59 @@
             {
               "type": "TT",
               "track": "ERS",
-              "papers": [22, 160, 202, 240, 197, 207]
+              "papers": [
+                22,
+                160,
+                202,
+                240,
+                197,
+                207
+              ]
             },
             {
               "type": "TT",
               "track": "AIR",
-              "papers": [8, 69, 94, 203, 17, 43]
+              "papers": [
+                43,
+                8,
+                94,
+                203,
+                17
+              ]
             },
             {
               "type": "TT",
               "track": "VIS",
-              "papers": [187, 62, 344, 312]
+              "papers": [
+                187,
+                62,
+                344,
+                312,
+                177
+              ]
             },
             {
               "type": "TT",
               "track": "IoT",
-              "papers": [147, 72, 96, 180, 259, 290]
+              "papers": [
+                147,
+                72,
+                96,
+                180,
+                259,
+                290
+              ]
             },
             {
               "type": "student",
               "title": "RDS & SRF (Student Papers)",
-              "papers": [418, 422, 334, 262, 414]
+              "papers": [
+                418,
+                422,
+                334,
+                414,
+                416
+              ]
             }
           ]
         },
@@ -342,24 +508,57 @@
             {
               "type": "TT",
               "track": "ERS",
-              "papers": [41, 40, 140, 77, 79]
+              "papers": [
+                41,
+                40,
+                77,
+                79
+              ]
             },
             {
               "type": "TT",
               "track": "NVS",
-              "papers": [55, 107, 61, 57, 89]
+              "papers": [
+                55,
+                107,
+                61,
+                57,
+                89
+              ]
             },
             {
               "type": "TT",
               "track": "AIR",
-              "papers": [278, 205, 385, 387, 4]
+              "papers": [
+                278,
+                205,
+                385,
+                387,
+                4
+              ]
             },
             {
               "type": "TT",
               "track": "SIP",
-              "papers": [238, 273, 311, 73]
+              "papers": [
+                238,
+                273,
+                311,
+                473
+              ]
             },
-            null
+            {
+              "type": "TT",
+              "track": "",
+              "papers": [
+                498,
+                69,
+                73,
+                140,
+                200,
+                471
+              ]
+            }
           ]
         },
         {
@@ -376,22 +575,46 @@
             {
               "type": "TT",
               "track": "AIR",
-              "papers": [340, 75, 294, 295, 143, 368]
+              "papers": [
+                340,
+                75,
+                294,
+                295,
+                143,
+                368
+              ]
             },
             {
               "type": "TT",
               "track": "NVS",
-              "papers": [189, 192, 279, 151]
+              "papers": [
+                189,
+                192,
+                279
+              ]
             },
             {
               "type": "TT",
               "track": "",
-              "papers": [152, 91, 142, 164, 141, 156, 200]
+              "papers": [
+                152,
+                91,
+                142,
+                164,
+                141,
+                156
+              ]
             },
             {
               "type": "TT",
               "track": "IoT",
-              "papers": [254, 274, 60, 462, 286, 351]
+              "papers": [
+                254,
+                274,
+                60,
+                462,
+                286
+              ]
             },
             null
           ]
