@@ -173,225 +173,73 @@ bodyClass: "homepage is-preload"
         15–17 December 2026
       </p>
 
-      <!-- Schedule Legend -->
-      <div class="program-legend">
-
-        <span class="legend-item">
-          <span class="legend-color legend-tt"></span>
-          <strong>TT:</strong> Technical Track
-        </span>
-
-        <span class="legend-item">
-          <span class="legend-color legend-ss"></span>
-          <strong>SS:</strong> Special Session
-        </span>
-
-        <span class="legend-item">
-          <span class="legend-color legend-student"></span>
-          Student Papers
-        </span>
-
-        <span class="legend-item">
-          Numbers indicate Paper IDs
-        </span>
-
-      </div>
-
-
       {% for day in schedule.conference %}
-
-        <div class="conference-day"
-             id="conference-day-{{ loop.index }}">
-
-          <div class="schedule-table-wrapper">
-
-            <table class="schedule-table technical-schedule-table"
-                   aria-label="Technical program for {{ day.date }}">
-
-              <thead>
-
-                <!-- Day Header -->
-                <tr>
-                  <th class="header-row-1"
-                      colspan="{{ schedule.rooms | length + 1 }}">
-
-                    {{ day.day }} –
-                    {{ day.weekday }},
-                    {{ day.date }}
-
-                  </th>
-                </tr>
-
-                <!-- Room Header -->
-                <tr>
-
-                  <th class="time-header" scope="col">
-                    Time / Session
-                  </th>
-
-                  {% for room in schedule.rooms %}
-
-                    <th class="room-header room-header-{{ loop.index }}"
-                        scope="col">
-
-                      <strong>{{ room.name }}</strong>
-
-                      <span class="room-venue">
-                        {{ room.venue }}
-                      </span>
-
-                    </th>
-
-                  {% endfor %}
-
-                </tr>
-
-              </thead>
-
-
-              <tbody>
-
-                {% for event in day.events %}
-
-                  <!-- Common Events -->
-                  {% if event.type == "common" %}
-
-                    <tr class="common-event-row event-{{ event.category }}">
-
-                      <th class="time-cell" scope="row">
-                        {{ event.time }}
-                      </th>
-
-                      <td class="common-event-cell"
-                          colspan="{{ schedule.rooms | length }}">
-
-                        {{ event.title }}
-
-                      </td>
-
-                    </tr>
-
-
-                  <!-- Parallel Technical Sessions -->
-                  {% elif event.type == "parallel" %}
-
-                    <tr class="parallel-session-row">
-
-                      <th class="time-cell session-time-cell"
-                          scope="row">
-
-                        <strong class="session-name">
-                          {{ event.name }}
-                        </strong>
-
-                        <span class="session-time">
-                          {{ event.time }}
-                        </span>
-
-                      </th>
-
-
-                      {% for session in event.sessions %}
-
-                        {% if session %}
-
-                          <td class="room-cell session-cell session-{{ session.type | lower }}">
-
-                            {% if session.type == "TT" %}
-
-                              <span class="session-type">
-                                Technical Track
-                              </span>
-
-                              {% if session.track %}
-
-                                <div class="track-title">
-
-                                  {{ schedule.tracks[session.track] }}
-
-                                  <strong>
-                                    ({{ session.track }})
-                                  </strong>
-
-                                </div>
-
-                              {% else %}
-
-                                <div class="track-title">
-                                  Technical Track
-                                </div>
-
-                              {% endif %}
-
-
-                            {% elif session.type == "SS" %}
-
-                              <span class="session-type">
-                                Special Session
-                              </span>
-
-                              <div class="track-title">
-                                {{ session.title }}
-                              </div>
-
-
-                            {% else %}
-
-                              <div class="track-title">
-                                {{ session.title }}
-                              </div>
-
+        {% set agendaDayIndex = loop.index %}
+        <section class="agenda-day" id="conference-day-{{ loop.index }}" aria-labelledby="agenda-heading-{{ loop.index }}">
+          <h3 class="agenda-day-heading" id="agenda-heading-{{ loop.index }}">{{ day.day }} <span>{{ day.weekday }}, {{ day.date }}</span></h3>
+          {% for event in day.events %}
+            {% set agendaEventIndex = loop.index %}
+            <div class="agenda-event{% if event.type == "parallel" %} agenda-event-parallel{% endif %}">
+              <div class="agenda-time">{{ event.time }}</div>
+              {% if event.type == "common" %}
+                <div class="agenda-common agenda-{{ event.category }}">
+                  {% if event.category == "keynote" %}<span class="agenda-kicker">{% if "Panel Discussion" in event.title %}Panel discussion{% else %}Keynote session{% endif %}</span>{% endif %}
+                  <div>{{ event.title }}</div>
+                </div>
+              {% elif event.type == "parallel" %}
+                <div class="agenda-parallel">
+                  <h4>{{ event.name }} <span>Parallel technical sessions</span></h4>
+                  <nav class="agenda-room-nav" id="rooms-{{ agendaDayIndex }}-{{ agendaEventIndex }}" aria-label="Room navigation for {{ day.day }}, {{ event.name }}">
+                    <span class="agenda-room-nav-label">Jump to parallel room:</span>
+                    {% for session in event.sessions %}
+                      {% if session %}
+                        <a class="agenda-room-number-{{ loop.index }}" href="#room-{{ agendaDayIndex }}-{{ agendaEventIndex }}-{{ loop.index }}">{{ schedule.rooms[loop.index0].name }}</a>
+                      {% endif %}
+                    {% endfor %}
+                  </nav>
+                  <div class="agenda-rooms">
+                    {% for session in event.sessions %}
+                      {% set room = schedule.rooms[loop.index0] %}
+                      {% if session %}
+                        <article id="room-{{ agendaDayIndex }}-{{ agendaEventIndex }}-{{ loop.index }}" class="agenda-room agenda-room-{{ session.type | lower }} agenda-room-number-{{ loop.index }}">
+                          <div class="agenda-room-heading">
+                            <span class="agenda-room-meta agenda-room-location">{{ room.name }} · {{ room.venue }}</span>
+                            <span class="agenda-track">
+                              {% if session.type == "TT" and session.track %}
+                                {{ schedule.tracks[session.track] or session.track }} ({{ session.track }})
+                              {% elif session.title %}{{ session.title }}
+                              {% else %}Technical Track{% endif %}
+                            </span>
+                            <span class="agenda-room-meta">{% if session.type == "SS" %}Special session · {% elif session.type == "student" %}Student papers · {% endif %}{{ session.papers | length }} papers</span>
+                          </div>
+                          <div class="agenda-room-body">
+                            {% if session.chairs %}
+                              <div class="agenda-chairs"><strong>Session Chairs</strong><p>{{ session.chairs }}</p></div>
                             {% endif %}
-
-
-                            {% if session.papers and session.papers.length %}
-
-                              <div class="paper-ids">
-
-                                <span class="paper-label">
-                                  Paper IDs:
-                                </span>
-
-                                {{ session.papers | join(", ") }}
-
-                              </div>
-
+                            <h5>Paper presentations</h5>
+                            {% if session.paper_details and session.paper_details.length %}
+                              <ul class="agenda-papers">
+                                {% for paper in session.paper_details %}
+                                  <li><span class="agenda-paper-id">#{{ paper.id }}</span><span>{{ paper.title }}</span></li>
+                                {% endfor %}
+                              </ul>
+                            {% elif session.papers and session.papers.length %}
+                              <p>Paper IDs: {{ session.papers | join(", ") }}</p>
                             {% endif %}
-
-                          </td>
-
-                        {% else %}
-
-                          <td class="room-cell empty-session">
-                            —
-                          </td>
-
-                        {% endif %}
-
-                      {% endfor %}
-
-                    </tr>
-
-                  {% endif %}
-
-                {% endfor %}
-
-              </tbody>
-
-            </table>
-
-          </div>
-
-          <div class="program-back-top">
-            <a href="#intro">Back to top &uarr;</a>
-          </div>
-
-        </div>
-
+                            <div class="agenda-room-return"><a href="#rooms-{{ agendaDayIndex }}-{{ agendaEventIndex }}">Back to parallel rooms &uarr;</a></div>
+                          </div>
+                        </article>
+                      {% endif %}
+                    {% endfor %}
+                  </div>
+                </div>
+              {% endif %}
+            </div>
+          {% endfor %}
+          <div class="program-back-top"><a href="#intro">Back to top &uarr;</a></div>
+        </section>
       {% endfor %}
-
     </div>
-
 
     <!-- ======================================== -->
     <!-- PROGRAM NOTE                             -->
