@@ -123,19 +123,31 @@
         {
           "type": "common",
           "time": "9:00 AM – 10:15 AM",
-          "title": "Inaugural Ceremony",
+          "title": "Inaugural Ceremony (9:30 AM: Inaugural Function; Chief Guest: Satya Gupta, VLSI Society of India (VSI); Guest of Honour: Dilesh Acharya, Vice President, D-Link India Ltd.)",
           "category": "ceremony"
         },
         {
           "type": "common",
-          "time": "10:30 AM – 12:00 Noon",
-          "title": "Tea & Keynote Session",
+          "time": "10:30 AM – 11:00 AM",
+          "title": "Tea Break",
+          "category": "break"
+        },
+        {
+          "type": "common",
+          "time": "11:00 AM",
+          "title": "Keynote: Satya Gupta, VLSI Society of India (VSI)",
+          "category": "keynote"
+        },
+        {
+          "type": "common",
+          "time": "11:30 AM",
+          "title": "Keynote: Keshab K. Parhi, University of Minnesota Twin Cities",
           "category": "keynote"
         },
         {
           "type": "parallel",
           "name": "Session I",
-          "time": "Pre-lunch Session",
+          "time": "12:00 Noon – 1:30 PM",
           "sessions": [
             {
               "type": "TT",
@@ -199,14 +211,20 @@
         },
         {
           "type": "common",
-          "time": "1:30 PM – 3:45 PM",
-          "title": "Lunch Break & Keynote Session",
+          "time": "1:30 PM – 2:30 PM",
+          "title": "Lunch Break",
+          "category": "break"
+        },
+        {
+          "type": "common",
+          "time": "2:30 PM",
+          "title": "Keynote: Virendra Singh, IIT Bombay",
           "category": "keynote"
         },
         {
           "type": "parallel",
           "name": "Session II",
-          "time": "Post-lunch Session",
+          "time": "3:45 PM onwards",
           "sessions": [
             {
               "type": "TT",
@@ -346,14 +364,26 @@
         },
         {
           "type": "common",
-          "time": "10:00 AM – 11:45 AM",
-          "title": "Tea & Keynote Session",
+          "time": "10:00 AM – 10:15 AM",
+          "title": "Tea Break",
+          "category": "break"
+        },
+        {
+          "type": "common",
+          "time": "10:15 AM",
+          "title": "Keynote: Sridevan Parameswaran, The University of Sydney, Australia",
+          "category": "keynote"
+        },
+        {
+          "type": "common",
+          "time": "11:00 AM",
+          "title": "Keynote: Ankur Bal, STMicroelectronics",
           "category": "keynote"
         },
         {
           "type": "parallel",
           "name": "Session IV",
-          "time": "Pre-lunch Session",
+          "time": "11:45 AM – 1:15 PM",
           "sessions": [
             {
               "type": "TT",
@@ -420,14 +450,20 @@
         },
         {
           "type": "common",
-          "time": "1:15 PM – 3:45 PM",
-          "title": "Lunch Break & Keynote Session",
+          "time": "1:15 PM – 2:15 PM",
+          "title": "Lunch Break",
+          "category": "break"
+        },
+        {
+          "type": "common",
+          "time": "2:15 PM – 3:15 PM",
+          "title": "Panel Discussion: Keshab K. Parhi, University of Minnesota Twin Cities; Dr. Ankur Bal, ST Microelectronics; Dr. Preet Yadav, NXP Semiconductors; Prof. Dipankar Pal, BITS-Pilani, Goa",
           "category": "keynote"
         },
         {
           "type": "parallel",
           "name": "Session V",
-          "time": "Post-lunch Session",
+          "time": "3:45 PM onwards",
           "sessions": [
             {
               "type": "TT",
@@ -564,14 +600,26 @@
         },
         {
           "type": "common",
-          "time": "10:00 AM – 11:45 AM",
-          "title": "Tea & Keynote Session",
+          "time": "10:00 AM – 10:15 AM",
+          "title": "Tea Break",
+          "category": "break"
+        },
+        {
+          "type": "common",
+          "time": "10:15 AM",
+          "title": "Keynote: Preet Yadav, NXP Semiconductors",
+          "category": "keynote"
+        },
+        {
+          "type": "common",
+          "time": "11:00 AM",
+          "title": "Keynote: Nishit Gupta, Director Design (India) Semiconductor Mission, Meity",
           "category": "keynote"
         },
         {
           "type": "parallel",
           "name": "Session VII",
-          "time": "Pre-lunch Session",
+          "time": "11:45 AM – 1:15 PM",
           "sessions": [
             {
               "type": "TT",
