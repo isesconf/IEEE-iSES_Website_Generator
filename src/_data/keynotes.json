@@ -124,6 +124,20 @@
   "title": "Title awaited.",
   "abstract_html": "<p>Abstract awaited.</p>",
   "bio_html": "<p>Suman Dwivedi is the Director of Engineering at LeadSoc Technologies, a company specializing in embedded software and VLSI design services. She has over 26 years of experience in the VLSI industry and holds a Master's degree in Electronics.</p><p>Her technical expertise includes semiconductor physical design. Throughout her professional career, she has held technical and managerial positions at Synopsys, GlobalFoundries, Intel, IBM, and Freescale Semiconductor.</p><p>She is an active member of the IEEE Circuits and Systems Society (CASS) and has presented research papers at various IEEE conferences.</p>"
+},
+
+{
+  "id": "ankur-bal",
+  "name": "Ankur Bal",
+  "affiliation": [
+    "ST Fellow and Director, Technology R&D",
+    "STMicroelectronics France"
+  ],
+  "photo": "/images/KeynoteSpeakers/AnkurBal.png",
+  "link": "",
+  "title": "Reinventing Analog with Digital Intelligence",
+  "abstract_html": "<p>The continued scaling of semiconductor technologies has fundamentally altered the balance between analog and digital design. While digital circuits continue to benefit from advances in process technology, analog and mixed-signal systems face increasing challenges arising from device variability, reduced voltage headroom, power constraints, and growing design complexity. Digitally assisted techniques have emerged as a powerful approach to overcoming these limitations by embedding calibration, adaptation, and self-correction capabilities within analog systems.</p><p>This keynote highlights the role of digital intelligence in enhancing the performance, robustness, and testability of modern mixed-signal integrated circuits. Practical examples drawn from data conversion, clock generation and recovery, and built-in self-test illustrate how digital assistance can effectively compensate for analog imperfections, improve manufacturing yield, and enable scalable implementation in advanced semiconductor technologies. As the boundaries between analog and digital continue to blur, digitally assisted design is becoming a key enabler for the next generation of high-performance, energy-efficient, and resilient electronic systems.</p>",
+  "bio_html": "<p>Ankur Bal is an ST Fellow and Director at STMicroelectronics France, in the Technology R&D group, with over 27 years of experience in the semiconductor industry. His work is focused on developing mixed-signal systems for data converters, analog sensors, PLLs, high-speed links, and embedded cores. His current work centers on heterogeneous integration, digitally assisted analog design, leveraging advanced digital signal processing techniques.</p><p>Ankur is the MIPI Alliance Die-to-Die chair and Chip-to-Chip vice chair. He holds over 95 U.S. patents and has authored 40 international publications.</p>"
 }
 
 ]
