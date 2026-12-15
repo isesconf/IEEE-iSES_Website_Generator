@@ -1,17 +1,124 @@
 ---
 layout: layouts/base.njk
-pageTitle: "iSES"
-bodyClass: "homepage is-preload"
+pageTitle: "Panel Discussion | iSES 2026"
+bodyClass: "is-preload"
 ---
 
-
 <div id="page-wrapper">
-<!-- Header -->
 
-<!-- Intro -->
-<section class="wrapper style2" id="intro">
-<div class="title">Panel Discussion</div>
-</section>
-<!-- Footer -->
+  <section class="wrapper style2" id="intro">
+
+    <div class="title">Panel Discussion</div>
+
+    <div class="container">
+
+      <!-- PANEL DISCUSSION TOPIC -->
+      <div class="panel-hero">
+
+        <div class="panel-hero__eyebrow">
+          iSES {{ site.year }} · Panel Discussion
+        </div>
+
+        <h1 class="panel-hero__title">
+          {{ panel.title }}
+        </h1>
+
+        <p class="panel-hero__subtitle">
+          Perspectives from Industry and Academia
+        </p>
+
+      </div>
+
+      <!-- PANELISTS -->
+      <section class="panel-section">
+
+        <h2 class="section-title center">
+          Distinguished Panelists
+        </h2>
+
+        <div class="panel-grid">
+
+          {% for id in panel.panelists %}
+
+            {% set p = people[id] %}
+
+            {% if p %}
+
+              <article class="panel-person">
+
+                <div class="panel-person__image-wrap">
+
+                  {% if p.photo %}
+
+                    <img
+                      class="panel-person__image"
+                      src="{{ site.basePath }}{{ p.photo }}"
+                      alt="{{ p.name }}"
+                    />
+
+                  {% else %}
+
+                    <div class="panel-person__placeholder"
+                         aria-hidden="true">
+                      {{ p.name | first | upper }}
+                    </div>
+
+                  {% endif %}
+
+                </div>
+
+                <div class="panel-person__content">
+
+                  <h3 class="panel-person__name">
+
+                    {% if p.url %}
+
+                      <a href="{{ p.url }}"
+                         target="_blank"
+                         rel="noopener noreferrer">
+                        {{ p.name }}
+                      </a>
+
+                    {% else %}
+
+                      {{ p.name }}
+
+                    {% endif %}
+
+                  </h3>
+
+                  {% if p.affiliation %}
+
+                    <p class="panel-person__affiliation">
+                      {{ p.affiliation }}
+                    </p>
+
+                  {% endif %}
+
+                </div>
+
+              </article>
+
+            {% endif %}
+
+          {% endfor %}
+
+        </div>
+
+      </section>
+
+      <!-- PROGRAM SCHEDULE LINK -->
+      <div class="panel-footer">
+
+        <a class="panel-program-btn"
+           href="{{ site.basePath }}/program-schedule.html">
+          View Technical Program Schedule →
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
 
 </div>

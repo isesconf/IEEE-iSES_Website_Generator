@@ -604,5 +604,23 @@
   "affiliation": "Director of Engineering, LeadSoc Technologies",
   "photo": "/images/KeynoteSpeakers/SumanDwivedi.png",
   "url": "https://www.linkedin.com/in/suman-dwivedi-99a83a9/"
+},
+"keshab-k-parhi": {
+  "name": "Prof. Keshab K Parhi",
+  "affiliation": "University of Minnesota Twin Cities, USA",
+  "photo": "/images/KeynoteSpeakers/KeshabParhi.jpg",
+  "url": ""
+},
+"ankur-bal": {
+  "name": "Ankur Bal",
+  "affiliation": "ST Fellow and Director, Technology R&D, STMicroelectronics France",
+  "photo": "/images/KeynoteSpeakers/AnkurBal.png",
+  "url": ""
+},
+"deepanker-pal": {
+  "name": "Prof. Deepanker Pal",
+  "affiliation": "",
+  "photo": "",
+  "url": ""
 }
 }
