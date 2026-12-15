@@ -617,10 +617,10 @@
   "photo": "/images/KeynoteSpeakers/AnkurBal.png",
   "url": ""
 },
-"deepanker-pal": {
-  "name": "Prof. Deepanker Pal",
-  "affiliation": "",
-  "photo": "",
-  "url": ""
+"dipankar-pal": {
+  "name": "Prof. Dipankar Pal",
+  "affiliation": "Professor, Department of Electrical & Electronics Engineering, BITS Pilani, K. K. Birla Goa Campus, India",
+  "photo": "/images/KeynoteSpeakers/DipankarPal.png",
+  "url": "https://www.bits-pilani.ac.in/goa/dipankar-pal/"
 }
 }
